@@ -24,6 +24,6 @@ jobs:
     - name: build and push Docker image
       uses: docker/build-push-action@v7.1.0
       with:
-        context: .
+        context: ./express-app/
         push: true
         tags: ${{ secrets.DOCKER_USERNAME }}/pipeline-project-test:latest
